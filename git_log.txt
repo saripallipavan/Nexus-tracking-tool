@@ -1,0 +1,10 @@
+﻿e7c48d0 Deleted vite.config.ts.timestamp-1765782830199-d1b19b8f300af8.mjs
+4c48b12 Added vite.config.ts.timestamp-1765782830199-d1b19b8f300af8.mjs
+eecaf5e Updated package-lock.json
+a6f77fd Sync local changes to remote
+94b84d5 Fix backdated tasks/leave, improve toast error handling, update auth security, and enable network access
+54dde9b feat: Unified Author-Client management, added admin leave balance control, and enhanced UI features
+9bef000 Implement Freelancer/Intern roles and fix employee deletion FK constraints
+ca041ed Fix type errors, resolve console issues, and improve stability
+209a718 Added DELETE_AND_EMAIL_VERIFICATION.md
+f9a7a0f Added PERFORMANCE_QUICK_GUIDE.md

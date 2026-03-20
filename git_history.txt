@@ -1,0 +1,20 @@
+﻿e7c48d0 Mon Dec 15 12:43:52 2025 Deleted vite.config.ts.timestamp-1765782830199-d1b19b8f300af8.mjs
+4c48b12 Mon Dec 15 12:43:51 2025 Added vite.config.ts.timestamp-1765782830199-d1b19b8f300af8.mjs
+eecaf5e Mon Dec 15 12:43:46 2025 Updated package-lock.json
+a6f77fd Mon Dec 8 10:44:27 2025 Sync local changes to remote
+94b84d5 Sat Dec 6 12:36:46 2025 Fix backdated tasks/leave, improve toast error handling, update auth security, and enable network access
+54dde9b Fri Dec 5 10:41:47 2025 feat: Unified Author-Client management, added admin leave balance control, and enhanced UI features
+9bef000 Thu Dec 4 16:48:39 2025 Implement Freelancer/Intern roles and fix employee deletion FK constraints
+ca041ed Thu Dec 4 13:56:05 2025 Fix type errors, resolve console issues, and improve stability
+209a718 Sun Nov 23 22:37:04 2025 Added DELETE_AND_EMAIL_VERIFICATION.md
+f9a7a0f Sun Nov 23 22:27:27 2025 Added PERFORMANCE_QUICK_GUIDE.md
+f366fde Sun Nov 23 22:12:54 2025 Added NAVIGATION_GUIDE.md
+7ae01d1 Sun Nov 23 22:00:48 2025 Added APPLICATION_FIX_SUMMARY.md
+9be8d03 Sun Nov 23 21:44:14 2025 Added MIGRATION_COMPLETED.md
+7eb2dc0 Sun Nov 23 21:31:47 2025 Added DAILY_WORK_LOG_SETUP.md
+193159c Sun Nov 23 21:26:57 2025 Added DAILY_WORK_LOG_COMPLETE.md
+4b110d9 Sun Nov 23 21:09:47 2025 Added APPLY_THIS_MIGRATION.sql
+24ad4cb Sat Nov 22 14:42:26 2025 Added QUICK_TEST_CHECKLIST.md
+b1d1c8e Sat Nov 22 14:25:44 2025 Added FIXES_IMPLEMENTED.md
+b911862 Sat Nov 22 14:10:52 2025 Added ENHANCEMENTS_IMPLEMENTED.md
+5ec5ce8 Sat Nov 22 13:06:10 2025 Updated CalendarView.tsx
